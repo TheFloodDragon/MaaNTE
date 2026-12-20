@@ -117,8 +117,8 @@ class _InterceptHandler(logging.Handler):
             level = _loguru_logger.level(record.levelname).name
         except (ValueError, AttributeError):
             level = record.levelno
-        frame, depth = logging.currentframe(), 2
-        while frame and frame.f_code.co_filename == logging.__file__:
+        frame, depth = logging.currentframe(), 0
+        while frame and (depth == 0 or frame.f_code.co_filename == logging.__file__):
             frame = frame.f_back
             depth += 1
         _loguru_logger.bind(file_only=getattr(record, "file_only", False)).opt(
@@ -151,7 +151,7 @@ _FILE_FORMAT = logging.Formatter(
 )
 _APP_LOGGER_NAME = "maante"
 _ROOT_LOGGER = logging.getLogger()
-_NOISY_LOGGER_NAMES = ("cv2", "numpy", "PIL", "matplotlib", "urllib3", "asyncio")
+_NOISY_LOGGER_NAMES = ("cv2", "numpy", "PIL", "matplotlib", "urllib3", "asyncio", "websockets")
 
 
 def _resolve_level(level) -> int:
@@ -189,8 +189,8 @@ def _setup_loguru_logger(log_dir="debug/custom", console_level="INFO"):
         format="{time:YYYY-MM-DD HH:mm:ss.SSS} | {level: <8} | {name}:{function}:{line} | {message}",
         encoding="utf-8",
         enqueue=True,
-        backtrace=True,
-        diagnose=True,
+        backtrace=False,
+        diagnose=False,
         filter=_enrich_record,
     )
 

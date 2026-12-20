@@ -458,6 +458,14 @@ def _check_admin_privilege():
 
 def _check_game_resolution():
     """连接控制器后检测游戏窗口分辨率"""
+    from utils.pienv import controller_name
+
+    if controller_name() == "CloudGame-Web":
+        # 网页预任务已验证真实 Win32 客户区及截图；不查找本地游戏进程。
+        screen.update_screen_size(screen.BASELINE_WIDTH, screen.BASELINE_HEIGHT)
+        logger.info("网页控制器使用已校验的 1280x720 识别基准")
+        return
+
     from utils.win32_process import find_window_by_process, get_client_size
 
     hwnd = find_window_by_process("HTGame.exe")

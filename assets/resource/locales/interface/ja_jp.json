@@ -336,5 +336,20 @@
     "task_new_volleyball_after_match": "試合後の行動",
     "task_new_volleyball_after_match_desc": "各試合終了後に再開するか離脱するか選択",
     "task_new_volleyball_after_match_restart": "再開",
-    "task_new_volleyball_after_match_leave": "離脱"
+    "task_new_volleyball_after_match_leave": "離脱",
+    "controller_cloud_game_web_label": "クラウドゲーム - Web",
+    "pretask_cloud_web_label": "クラウド異環起動（Web）",
+    "pretask_cloud_web_desc": "「クラウドゲーム - Web」コントローラーでこの事前タスクを追加してください（MXU 2.9.0 以降が必要）。専用プロファイルのブラウザーで公式クラウド異環ページを開くか再利用し、手動ログインを待ち、利用時間を確認します。その後は自動で待機列に並ぶか手動入場を待ち、ゲーム内ログインとポップアップを処理します。利用時間やパスの購入、認証情報の入力、普段のブラウザーデータの読み取りは行いません。\n\n配信開始後はまず 1280×720 の通常ウィンドウを試します。映像がクライアント領域を覆わない場合はブラウザーを自動で全画面に切り替え、再検証します（全画面への切り替えには 16:9 のディスプレイが必要です）。黒帯のない 16:9 映像で、実際の Win32 キャプチャからメイン画面を認識できた場合のみ引き継ぎます。後続タスクのため全画面を維持する場合があり、最終的な通常ウィンドウは保証しません。16:9 でない映像や黒帯がある場合は引き継ぎを拒否します。任意のウィンドウ、画面の遮蔽、切断されたデスクトップでのバックグラウンド動作は保証しません。未検証の後続タスクも互換性保証の対象外です。\n\n事前タスクのログは debug/cloud_web_pretask にあります。中止するには専用ブラウザーを閉じてください。配信に必要な UDP 通信を許可する必要があります。",
+    "task_cloud_web_option_auto_queue": "自動待機列",
+    "task_cloud_web_option_auto_queue_desc": "既定でオン。ログインと時間確認後に自動で待機列へ進みます。オフの場合は手動で入場してください。その場合も配信とメイン画面の検証を待ち、直ちに成功とはしません。",
+    "task_cloud_web_option_login_timeout": "ログイン待機（分）",
+    "task_cloud_web_option_login_timeout_desc": "ブラウザーでの手動ログインを待つ上限（1–120 分）。超過すると安全に停止します。",
+    "task_cloud_web_option_queue_timeout": "待機列／手動入場の待機（分）",
+    "task_cloud_web_option_queue_timeout_desc": "自動待機列と手動入場で共通の待機上限（1–1440 分）。超過時は自動モードで待機列からの退出を試み、手動モードでは待機のみ停止します。無人時の入場で時間を消費しないようブラウザーを確認してください。",
+    "task_cloud_web_option_timeout_input": "分",
+    "task_cloud_web_option_fullscreen": "起動中のみ一時的に全画面",
+    "task_cloud_web_option_fullscreen_desc": "既定でオフ。配信起動中の一時的な全画面のみを制御します。設定に関係なく、引き継ぎではまず 1280×720 の通常ウィンドウを試し、必要に応じてブラウザーを自動で全画面にして再検証します。成功した場合はタスク実行中も全画面を維持します。全画面への切り替えには 16:9 のディスプレイが必要です。16:9 でない映像、黒帯、実際の Win32 検証失敗では引き継ぎを拒否します。最終的な通常ウィンドウや任意のバックグラウンド動作は保証しません。",
+    "cloud_web_focus_start": "クラウド異環（Web）を起動中",
+    "cloud_web_focus_done": "メイン画面とウィンドウの引き継ぎ検証に成功しました",
+    "cloud_web_focus_failed": "クラウド異環（Web）の起動に失敗しました。ログを確認してください"
 }

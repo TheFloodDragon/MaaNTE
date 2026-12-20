@@ -1,0 +1,107 @@
+{
+    "task": [],
+    "option": {
+        "CloudWebAutoQueue": {
+            "type": "switch",
+            "label": "$task_cloud_web_option_auto_queue",
+            "description": "$task_cloud_web_option_auto_queue_desc",
+            "default_case": "Yes",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "label": "$option_switch_case_yes",
+                    "pipeline_override": {
+                        "CloudWebAutoQueueConfig": {
+                            "attach": {
+                                "auto_queue": true
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "label": "$option_switch_case_no",
+                    "pipeline_override": {
+                        "CloudWebAutoQueueConfig": {
+                            "attach": {
+                                "auto_queue": false
+                            }
+                        }
+                    }
+                }
+            ]
+        },
+        "CloudWebLoginTimeout": {
+            "type": "input",
+            "label": "$task_cloud_web_option_login_timeout",
+            "description": "$task_cloud_web_option_login_timeout_desc",
+            "inputs": [
+                {
+                    "name": "minutes",
+                    "label": "$task_cloud_web_option_timeout_input",
+                    "default": "10",
+                    "pipeline_type": "int",
+                    "verify": "^(?:[1-9]|[1-9]\\d|1[01]\\d|120)$"
+                }
+            ],
+            "pipeline_override": {
+                "CloudWebLoginTimeoutConfig": {
+                    "attach": {
+                        "minutes": "{minutes}"
+                    }
+                }
+            }
+        },
+        "CloudWebQueueTimeout": {
+            "type": "input",
+            "label": "$task_cloud_web_option_queue_timeout",
+            "description": "$task_cloud_web_option_queue_timeout_desc",
+            "inputs": [
+                {
+                    "name": "minutes",
+                    "label": "$task_cloud_web_option_timeout_input",
+                    "default": "60",
+                    "pipeline_type": "int",
+                    "verify": "^(?:[1-9]\\d{0,2}|1[0-3]\\d{2}|14[0-3]\\d|1440)$"
+                }
+            ],
+            "pipeline_override": {
+                "CloudWebQueueTimeoutConfig": {
+                    "attach": {
+                        "minutes": "{minutes}"
+                    }
+                }
+            }
+        },
+        "CloudWebFullscreen": {
+            "type": "switch",
+            "label": "$task_cloud_web_option_fullscreen",
+            "description": "$task_cloud_web_option_fullscreen_desc",
+            "default_case": "No",
+            "cases": [
+                {
+                    "name": "Yes",
+                    "label": "$option_switch_case_yes",
+                    "pipeline_override": {
+                        "CloudWebFullscreenConfig": {
+                            "attach": {
+                                "fullscreen": true
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "No",
+                    "label": "$option_switch_case_no",
+                    "pipeline_override": {
+                        "CloudWebFullscreenConfig": {
+                            "attach": {
+                                "fullscreen": false
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    }
+}

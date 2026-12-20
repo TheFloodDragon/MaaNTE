@@ -336,5 +336,20 @@
     "task_new_volleyball_after_match": "경기 후 행동",
     "task_new_volleyball_after_match_desc": "매 경기 종료 후 재시작 또는 종료 선택",
     "task_new_volleyball_after_match_restart": "재시작",
-    "task_new_volleyball_after_match_leave": "종료"
+    "task_new_volleyball_after_match_leave": "종료",
+    "controller_cloud_game_web_label": "클라우드 게임 - 웹",
+    "pretask_cloud_web_label": "클라우드 이환 시작(웹)",
+    "pretask_cloud_web_desc": "'클라우드 게임 - 웹' 컨트롤러에서 이 사전 작업을 추가하세요(MXU 2.9.0 이상 필요). 전용 프로필의 브라우저에서 공식 클라우드 이환 페이지를 열거나 재사용하고 수동 로그인을 기다립니다. 이용 시간을 확인한 뒤 자동 대기열 또는 수동 입장을 기다리고 게임 내 로그인과 팝업을 처리합니다. 이용 시간이나 패스를 구매하거나 인증 정보를 입력하지 않으며 일상 브라우저 데이터도 읽지 않습니다.\n\n스트리밍 시작 후 먼저 1280×720 일반 창을 시도합니다. 영상이 클라이언트 영역을 채우지 못하면 브라우저를 자동으로 전체 화면으로 전환하고 다시 검증합니다(전체 화면 전환에는 16:9 디스플레이가 필요합니다). 검은 여백 없는 16:9 영상이며 실제 Win32 캡처에서 게임 메인 화면을 인식해야 인계합니다. 후속 작업을 위해 전체 화면을 유지할 수 있으며 최종 일반 창을 보장하지 않습니다. 16:9가 아닌 영상이나 검은 여백이 있으면 인계를 거부합니다. 임의의 창, 가려진 화면, 연결이 끊긴 데스크톱에서의 백그라운드 작동은 보장하지 않습니다. 실측하지 않은 후속 작업도 호환성을 보장하지 않습니다.\n\n사전 작업 로그는 debug/cloud_web_pretask에 있습니다. 중단하려면 전용 브라우저를 닫으세요. 스트리밍에 필요한 UDP 통신을 허용해야 합니다.",
+    "task_cloud_web_option_auto_queue": "자동 대기열",
+    "task_cloud_web_option_auto_queue_desc": "기본 켜짐. 로그인과 이용 시간 확인 후 자동으로 대기열에 들어갑니다. 끄면 직접 입장해야 하며, 이 경우도 스트리밍과 게임 메인 화면 검증까지 기다리고 즉시 성공으로 처리하지 않습니다.",
+    "task_cloud_web_option_login_timeout": "로그인 대기(분)",
+    "task_cloud_web_option_login_timeout_desc": "브라우저에서 수동 로그인을 기다리는 최대 시간(1–120분)입니다. 초과하면 안전하게 중지합니다.",
+    "task_cloud_web_option_queue_timeout": "대기열 / 수동 입장 대기(분)",
+    "task_cloud_web_option_queue_timeout_desc": "자동 대기열과 수동 입장의 공통 대기 제한(1–1440분)입니다. 초과하면 자동 모드는 대기열 나가기를 시도하고 수동 모드는 대기만 중지합니다. 무인 입장으로 시간이 소모되지 않도록 브라우저를 확인하세요.",
+    "task_cloud_web_option_timeout_input": "분",
+    "task_cloud_web_option_fullscreen": "시작 중 임시 전체 화면",
+    "task_cloud_web_option_fullscreen_desc": "기본 꺼짐. 스트리밍 시작 중 임시 전체 화면만 제어합니다. 설정과 관계없이 인계 시 먼저 1280×720 일반 창을 시도하고, 필요하면 브라우저를 자동으로 전체 화면으로 전환해 다시 검증합니다. 검증에 성공한 전체 화면은 작업 실행 중 유지합니다. 전체 화면 전환에는 16:9 디스플레이가 필요합니다. 16:9가 아닌 영상, 검은 여백 또는 실제 Win32 검증 실패 시 인계를 거부합니다. 최종 일반 창이나 임의의 백그라운드 작동은 보장하지 않습니다.",
+    "cloud_web_focus_start": "클라우드 이환(웹) 시작 중",
+    "cloud_web_focus_done": "게임 메인 화면 및 창 인계 검증을 통과했습니다",
+    "cloud_web_focus_failed": "클라우드 이환(웹) 시작 실패. 로그를 확인하세요"
 }

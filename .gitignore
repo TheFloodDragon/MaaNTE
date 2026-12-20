@@ -475,3 +475,8 @@ scripts/*
 !scripts/update_navi_coordinate_transform.py
 # Models
 assets/resource/base/model/*
+
+# Local cloud browser profile (contains login state)
+/cache/
+# Local assistant runtime
+/.narrafork/

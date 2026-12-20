@@ -19,7 +19,7 @@ on:
 
 env:
   MAA_FRAMEWORK_VERSION: "v5.16.1"
-  MXU_VERSION: "v2.1.3"
+  MXU_VERSION: "v2.9.0" # 预任务失败中止启动及取消直接子进程
 
 permissions:
   contents: write

@@ -336,5 +336,20 @@
     "task_new_volleyball_after_match": "赛后行为",
     "task_new_volleyball_after_match_desc": "每场比赛结束后选择重新开始刷货币或直接离开",
     "task_new_volleyball_after_match_restart": "重新开始",
-    "task_new_volleyball_after_match_leave": "离开"
+    "task_new_volleyball_after_match_leave": "离开",
+    "controller_cloud_game_web_label": "云游戏 - 网页",
+    "pretask_cloud_web_label": "云异环启动（网页）",
+    "pretask_cloud_web_desc": "选择“云游戏 - 网页”控制器后添加本前置任务（需要 MXU 2.9.0+）。使用独立浏览器配置打开或复用官方云异环网页，等待你手动登录，检查时长并按选项自动排队或等待手动进入，处理游戏内登录与弹窗。不会购买时长、开通畅玩卡或代填账号验证码，也不读取日常浏览器数据。\n\n串流就绪后优先尝试 1280×720 标准窗口；若视频无法覆盖客户区，会自动切换为浏览器全屏并重新校验（全屏回退需要 16:9 显示器）。只有画面无黑边、符合 16:9 且真实 Win32 截图能识别游戏主界面时才允许控制器连接；通过后可能保持全屏供后续任务运行，不保证最终为标准窗口。非 16:9 画面或存在黑边时拒绝交接。不能保证任意窗口、遮挡或断开的桌面会话可后台运行；未经实测的后续任务不在兼容承诺内。\n\n预任务日志见 debug/cloud_web_pretask；关闭专用浏览器可中止。网络须允许云串流所需的 UDP 通信。",
+    "task_cloud_web_option_auto_queue": "自动排队",
+    "task_cloud_web_option_auto_queue_desc": "默认开启。登录并检查时长后自动进入游戏排队；关闭后请手动进入，流程仍会等待串流和游戏主界面校验，不会立即报告成功。",
+    "task_cloud_web_option_login_timeout": "登录等待（分钟）",
+    "task_cloud_web_option_login_timeout_desc": "未登录时等待你在浏览器中完成登录的最长时间（1–120），超时后安全停止。",
+    "task_cloud_web_option_queue_timeout": "排队／手动进入等待（分钟）",
+    "task_cloud_web_option_queue_timeout_desc": "自动排队或手动进入的共同等待上限（1–1440 分钟）。自动模式超时会尝试退出排队，手动模式仅停止等待；请确认浏览器状态，防止稍后无人值守进入游戏消耗时长。",
+    "task_cloud_web_option_timeout_input": "分钟",
+    "task_cloud_web_option_fullscreen": "启动阶段临时全屏",
+    "task_cloud_web_option_fullscreen_desc": "默认关闭，仅控制启动串流阶段的临时全屏。无论此选项是否开启，交接都会先尝试 1280×720 标准窗口；必要时自动切换为浏览器全屏并重新校验，通过后保持全屏供任务运行。全屏回退需要 16:9 显示器；画面非 16:9、有黑边或真实 Win32 校验失败时拒绝交接，不保证最终标准窗口或任意窗口后台运行。",
+    "cloud_web_focus_start": "开始启动云异环（网页）",
+    "cloud_web_focus_done": "云异环网页已通过游戏主界面与窗口交接校验",
+    "cloud_web_focus_failed": "云异环（网页）启动失败，请查看日志"
 }

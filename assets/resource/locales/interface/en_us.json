@@ -336,5 +336,20 @@
     "task_new_volleyball_after_match": "After Match",
     "task_new_volleyball_after_match_desc": "Choose to restart or leave after each match",
     "task_new_volleyball_after_match_restart": "Restart",
-    "task_new_volleyball_after_match_leave": "Leave"
+    "task_new_volleyball_after_match_leave": "Leave",
+    "controller_cloud_game_web_label": "Cloud Game - Web",
+    "pretask_cloud_web_label": "Start Cloud NTE (Web)",
+    "pretask_cloud_web_desc": "Add this pre-task with the Cloud Game - Web controller (MXU 2.9.0+ required). It opens or reuses the official Cloud NTE page in an isolated browser profile, waits for manual login, checks play time, then queues automatically or waits for manual entry and handles in-game login and popups. It never buys play time or passes, fills credentials, or reads everyday browser data.\n\nOnce streaming, handoff first tries a 1280×720 normal window. If the video cannot cover the client area, it automatically switches to browser fullscreen and checks again (fullscreen fallback requires a 16:9 display). Handoff requires a borderless 16:9 game image and main-screen recognition in a real Win32 capture. Fullscreen may remain active for subsequent tasks; a final normal window is not guaranteed. Non-16:9 images or black bars are rejected. Background operation with arbitrary windows, occlusion, or disconnected desktops is not guaranteed. Untested follow-up tasks are not claimed compatible.\n\nPre-task logs are in debug/cloud_web_pretask; close the dedicated browser to abort. The network must allow UDP needed by cloud streaming.",
+    "task_cloud_web_option_auto_queue": "Auto Queue",
+    "task_cloud_web_option_auto_queue_desc": "On by default. Queues after login and play-time checks. When off, enter manually; startup still waits for the stream and verified main game screen rather than immediately reporting success.",
+    "task_cloud_web_option_login_timeout": "Login Wait (minutes)",
+    "task_cloud_web_option_login_timeout_desc": "Maximum wait for manual browser login (1–120 minutes); stops safely on timeout.",
+    "task_cloud_web_option_queue_timeout": "Queue / Manual Entry Wait (minutes)",
+    "task_cloud_web_option_queue_timeout_desc": "Shared wait limit for automatic queueing or manual entry (1–1440 minutes). On timeout, automatic mode attempts to leave the queue; manual mode only stops waiting. Check the browser to prevent unattended entry from consuming play time.",
+    "task_cloud_web_option_timeout_input": "Minutes",
+    "task_cloud_web_option_fullscreen": "Temporary Fullscreen During Startup",
+    "task_cloud_web_option_fullscreen_desc": "Off by default; only controls temporary fullscreen during stream startup. Regardless of this setting, handoff first tries a 1280×720 normal window and switches to browser fullscreen if necessary, then validates again. Successful fullscreen fallback stays active for tasks and requires a 16:9 display. Non-16:9 images, black bars, or failed real Win32 checks prevent handoff. A final normal window or arbitrary background operation is not guaranteed.",
+    "cloud_web_focus_start": "Starting Cloud NTE (Web)",
+    "cloud_web_focus_done": "Cloud NTE passed main-screen and window handoff checks",
+    "cloud_web_focus_failed": "Cloud NTE (Web) startup failed; see the log"
 }

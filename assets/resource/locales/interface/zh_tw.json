@@ -336,5 +336,20 @@
     "task_new_volleyball_after_match": "賽後行為",
     "task_new_volleyball_after_match_desc": "每場比賽結束後選擇重新開始刷貨幣或直接離開",
     "task_new_volleyball_after_match_restart": "重新開始",
-    "task_new_volleyball_after_match_leave": "離開"
+    "task_new_volleyball_after_match_leave": "離開",
+    "controller_cloud_game_web_label": "雲遊戲 - 網頁",
+    "pretask_cloud_web_label": "雲異環啟動（網頁）",
+    "pretask_cloud_web_desc": "選擇「雲遊戲 - 網頁」控制器後新增此前置任務（需要 MXU 2.9.0+）。使用獨立瀏覽器設定開啟或重用官方雲異環網頁，等候你手動登入，檢查時長後依選項自動排隊或等候手動進入，再處理遊戲內登入與彈窗。不會購買時長、開通暢玩卡或代填帳號驗證碼，也不讀取日常瀏覽器資料。\n\n串流就緒後優先嘗試 1280×720 標準視窗；若影片無法覆蓋用戶區，會自動切換為瀏覽器全螢幕並重新校驗（全螢幕回退需要 16:9 顯示器）。只有畫面無黑邊、符合 16:9 且真實 Win32 截圖可辨識遊戲主介面時才允許控制器連線；通過後可能維持全螢幕供後續任務執行，不保證最終為標準視窗。畫面非 16:9 或有黑邊時拒絕交接。不保證任意視窗、遮擋或中斷的桌面工作階段可在背景執行；未經實測的後續任務不在相容承諾內。\n\n前置任務日誌見 debug/cloud_web_pretask；關閉專用瀏覽器可中止。網路須允許雲端串流所需的 UDP 通訊。",
+    "task_cloud_web_option_auto_queue": "自動排隊",
+    "task_cloud_web_option_auto_queue_desc": "預設開啟。登入並檢查時長後自動排隊；關閉後請手動進入，流程仍會等候串流與遊戲主介面校驗，不會立即回報成功。",
+    "task_cloud_web_option_login_timeout": "登入等候（分鐘）",
+    "task_cloud_web_option_login_timeout_desc": "未登入時等候你在瀏覽器完成登入的最長時間（1–120），逾時後安全停止。",
+    "task_cloud_web_option_queue_timeout": "排隊／手動進入等候（分鐘）",
+    "task_cloud_web_option_queue_timeout_desc": "自動排隊或手動進入的共同等候上限（1–1440 分鐘）。自動模式逾時會嘗試退出排隊，手動模式僅停止等候；請確認瀏覽器狀態，防止稍後無人值守進入遊戲消耗時長。",
+    "task_cloud_web_option_timeout_input": "分鐘",
+    "task_cloud_web_option_fullscreen": "啟動階段暫時全螢幕",
+    "task_cloud_web_option_fullscreen_desc": "預設關閉，僅控制啟動串流階段的暫時全螢幕。不論是否開啟，交接都會先嘗試 1280×720 標準視窗；必要時自動切換為瀏覽器全螢幕並重新校驗，通過後維持全螢幕供任務執行。全螢幕回退需要 16:9 顯示器；畫面非 16:9、有黑邊或真實 Win32 校驗失敗時拒絕交接，不保證最終標準視窗或任意視窗可在背景執行。",
+    "cloud_web_focus_start": "開始啟動雲異環（網頁）",
+    "cloud_web_focus_done": "雲異環網頁已通過遊戲主介面與視窗交接校驗",
+    "cloud_web_focus_failed": "雲異環（網頁）啟動失敗，請查看日誌"
 }
